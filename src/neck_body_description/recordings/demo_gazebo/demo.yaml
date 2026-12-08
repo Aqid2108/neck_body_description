@@ -1,0 +1,2496 @@
+# trajectory_msgs/msg/JointTrajectory (times shifted +1 s so the
+# controller has time to reach the first pose)
+joint_names: [head_yaw_joint, lower_pitch_joint, upper_pitch_joint]
+points:
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 0}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 10000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 20000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 30000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 40000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 50000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 60000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 70000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 80000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 90000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 100000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 110000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 120000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 130000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 140000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 150000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 160000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 170000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 180000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 190000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 200000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 211000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 221000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 230000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 240000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 250000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 260000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 270000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 281000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 291000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 300000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 310000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 320000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 330000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 341000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 351000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 361000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 370000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 380000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 390000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 400000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 410000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 420000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 430000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 440000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 450000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 460000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 470000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 480000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 490000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 500000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 510000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 520000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 530000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 540000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 550000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 560000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 570000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 580000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 590000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 600000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 610000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 620000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 631000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 640000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 650000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 660000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 670000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 680000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 690000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 700000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 710000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 720000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 730000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 740000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 750000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 760000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 770000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 780000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 790000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 800000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 810000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 820000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 830000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 840000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 850000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 860000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 869000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 880000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 890000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 901000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 910000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 920000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 930000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 940000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 950000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 960000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 970000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 980000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 1, nanosec: 990000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 0}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 10000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 20000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 30000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 40000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 50000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 60000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 70000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 80000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 90000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 100000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 110000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 120000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 130000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 140000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 150000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 160000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 171000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 180000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 190000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 200000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 210000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 220000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 230000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 240000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 250000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 260000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 270000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 280000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 291000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 300000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 310000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 320000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 330000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 340000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 350000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 360000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 370000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 380000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 390000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 401000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 410000000}
+- positions: [-1.047198, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 420000000}
+- positions: [-1.039185, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 430000000}
+- positions: [-1.023961, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 440000000}
+- positions: [-1.002247, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 450000000}
+- positions: [-0.974691, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 461000000}
+- positions: [-0.941879, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 470000000}
+- positions: [-0.904335, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 480000000}
+- positions: [-0.862533, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 490000000}
+- positions: [-0.816898, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 500000000}
+- positions: [-0.769898, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 510000000}
+- positions: [-0.722898, 0.436332, 0.698132]
+  time_from_start: {sec: 2, nanosec: 520000000}
+- positions: [-0.711528, 0.432811, 0.698132]
+  time_from_start: {sec: 2, nanosec: 530000000}
+- positions: [-0.699974, 0.425764, 0.691604]
+  time_from_start: {sec: 2, nanosec: 540000000}
+- positions: [-0.683231, 0.415722, 0.681094]
+  time_from_start: {sec: 2, nanosec: 550000000}
+- positions: [-0.661817, 0.402984, 0.667915]
+  time_from_start: {sec: 2, nanosec: 560000000}
+- positions: [-0.636199, 0.387821, 0.652333]
+  time_from_start: {sec: 2, nanosec: 570000000}
+- positions: [-0.606798, 0.370474, 0.634588]
+  time_from_start: {sec: 2, nanosec: 580000000}
+- positions: [-0.573991, 0.351162, 0.614897]
+  time_from_start: {sec: 2, nanosec: 590000000}
+- positions: [-0.53812, 0.330082, 0.593454]
+  time_from_start: {sec: 2, nanosec: 600000000}
+- positions: [-0.499491, 0.30741, 0.570435]
+  time_from_start: {sec: 2, nanosec: 610000000}
+- positions: [-0.45838, 0.283306, 0.545997]
+  time_from_start: {sec: 2, nanosec: 620000000}
+- positions: [-0.448673, 0.278758, 0.541793]
+  time_from_start: {sec: 2, nanosec: 630000000}
+- positions: [-0.439542, 0.27335, 0.536536]
+  time_from_start: {sec: 2, nanosec: 640000000}
+- positions: [-0.426272, 0.265552, 0.528966]
+  time_from_start: {sec: 2, nanosec: 650000000}
+- positions: [-0.409278, 0.255602, 0.519314]
+  time_from_start: {sec: 2, nanosec: 660000000}
+- positions: [-0.388933, 0.243715, 0.507789]
+  time_from_start: {sec: 2, nanosec: 670000000}
+- positions: [-0.365571, 0.230086, 0.494578]
+  time_from_start: {sec: 2, nanosec: 680000000}
+- positions: [-0.339494, 0.214888, 0.479849]
+  time_from_start: {sec: 2, nanosec: 690000000}
+- positions: [-0.310973, 0.198279, 0.463755]
+  time_from_start: {sec: 2, nanosec: 700000000}
+- positions: [-0.280254, 0.180399, 0.446431]
+  time_from_start: {sec: 2, nanosec: 710000000}
+- positions: [-0.247555, 0.161376, 0.428001]
+  time_from_start: {sec: 2, nanosec: 720000000}
+- positions: [-0.240915, 0.158151, 0.425205]
+  time_from_start: {sec: 2, nanosec: 730000000}
+- positions: [-0.233419, 0.153756, 0.421119]
+  time_from_start: {sec: 2, nanosec: 740000000}
+- positions: [-0.222594, 0.147441, 0.41526]
+  time_from_start: {sec: 2, nanosec: 750000000}
+- positions: [-0.208772, 0.139398, 0.407805]
+  time_from_start: {sec: 2, nanosec: 761000000}
+- positions: [-0.191845, 0.129564, 0.398694]
+  time_from_start: {sec: 2, nanosec: 771000000}
+- positions: [-0.172939, 0.118591, 0.388531]
+  time_from_start: {sec: 2, nanosec: 780000000}
+- positions: [-0.151844, 0.106356, 0.377201]
+  time_from_start: {sec: 2, nanosec: 790000000}
+- positions: [-0.128778, 0.092986, 0.364822]
+  time_from_start: {sec: 2, nanosec: 801000000}
+- positions: [-0.10394, 0.078593, 0.351498]
+  time_from_start: {sec: 2, nanosec: 810000000}
+- positions: [-0.077506, 0.063281, 0.337325]
+  time_from_start: {sec: 2, nanosec: 820000000}
+- positions: [-0.072829, 0.060912, 0.335416]
+  time_from_start: {sec: 2, nanosec: 830000000}
+- positions: [-0.06662, 0.057283, 0.332194]
+  time_from_start: {sec: 2, nanosec: 840000000}
+- positions: [-0.057692, 0.052084, 0.327587]
+  time_from_start: {sec: 2, nanosec: 850000000}
+- positions: [-0.046319, 0.045472, 0.321734]
+  time_from_start: {sec: 2, nanosec: 860000000}
+- positions: [-0.032744, 0.037589, 0.31476]
+  time_from_start: {sec: 2, nanosec: 870000000}
+- positions: [-0.017188, 0.028561, 0.306777]
+  time_from_start: {sec: 2, nanosec: 880000000}
+- positions: [0.000151, 0.018502, 0.297885]
+  time_from_start: {sec: 2, nanosec: 890000000}
+- positions: [0.019095, 0.007517, 0.288176]
+  time_from_start: {sec: 2, nanosec: 900000000}
+- positions: [0.039484, -0.004302, 0.277732]
+  time_from_start: {sec: 2, nanosec: 910000000}
+- positions: [0.061172, -0.016873, 0.266625]
+  time_from_start: {sec: 2, nanosec: 920000000}
+- positions: [0.064672, -0.018704, 0.265263]
+  time_from_start: {sec: 2, nanosec: 931000000}
+- positions: [0.06984, -0.021743, 0.262675]
+  time_from_start: {sec: 2, nanosec: 940000000}
+- positions: [0.077251, -0.026089, 0.258983]
+  time_from_start: {sec: 2, nanosec: 950000000}
+- positions: [0.086679, -0.031612, 0.254299]
+  time_from_start: {sec: 2, nanosec: 960000000}
+- positions: [0.097924, -0.038194, 0.248722]
+  time_from_start: {sec: 2, nanosec: 970000000}
+- positions: [0.110804, -0.045729, 0.242339]
+  time_from_start: {sec: 2, nanosec: 980000000}
+- positions: [0.125154, -0.054121, 0.235233]
+  time_from_start: {sec: 2, nanosec: 990000000}
+- positions: [0.140829, -0.063285, 0.227476]
+  time_from_start: {sec: 3, nanosec: 0}
+- positions: [0.157696, -0.073144, 0.219132]
+  time_from_start: {sec: 3, nanosec: 10000000}
+- positions: [0.175634, -0.083629, 0.210261]
+  time_from_start: {sec: 3, nanosec: 20000000}
+- positions: [0.178295, -0.085109, 0.20915]
+  time_from_start: {sec: 3, nanosec: 30000000}
+- positions: [0.182603, -0.087684, 0.207039]
+  time_from_start: {sec: 3, nanosec: 40000000}
+- positions: [0.188768, -0.091363, 0.204029]
+  time_from_start: {sec: 3, nanosec: 50000000}
+- positions: [0.196604, -0.096035, 0.200208]
+  time_from_start: {sec: 3, nanosec: 60000000}
+- positions: [0.205944, -0.101602, 0.195659]
+  time_from_start: {sec: 3, nanosec: 70000000}
+- positions: [0.216637, -0.107974, 0.190454]
+  time_from_start: {sec: 3, nanosec: 80000000}
+- positions: [0.228548, -0.11507, 0.184659]
+  time_from_start: {sec: 3, nanosec: 90000000}
+- positions: [0.241555, -0.122818, 0.178332]
+  time_from_start: {sec: 3, nanosec: 100000000}
+- positions: [0.255549, -0.131153, 0.171527]
+  time_from_start: {sec: 3, nanosec: 110000000}
+- positions: [0.270431, -0.140015, 0.164291]
+  time_from_start: {sec: 3, nanosec: 120000000}
+- positions: [0.272393, -0.141211, 0.163365]
+  time_from_start: {sec: 3, nanosec: 131000000}
+- positions: [0.275972, -0.143415, 0.161605]
+  time_from_start: {sec: 3, nanosec: 140000000}
+- positions: [0.281082, -0.14656, 0.159094]
+  time_from_start: {sec: 3, nanosec: 150000000}
+- positions: [0.287568, -0.150553, 0.155908]
+  time_from_start: {sec: 3, nanosec: 160000000}
+- positions: [0.295294, -0.155308, 0.152114]
+  time_from_start: {sec: 3, nanosec: 170000000}
+- positions: [0.304135, -0.160749, 0.147773]
+  time_from_start: {sec: 3, nanosec: 180000000}
+- positions: [0.313979, -0.166808, 0.14294]
+  time_from_start: {sec: 3, nanosec: 190000000}
+- positions: [0.324727, -0.173423, 0.137663]
+  time_from_start: {sec: 3, nanosec: 200000000}
+- positions: [0.336288, -0.180538, 0.131988]
+  time_from_start: {sec: 3, nanosec: 211000000}
+- positions: [0.348581, -0.188104, 0.125954]
+  time_from_start: {sec: 3, nanosec: 221000000}
+- positions: [0.350118, -0.1891, 0.125164]
+  time_from_start: {sec: 3, nanosec: 230000000}
+- positions: [0.353037, -0.190993, 0.123663]
+  time_from_start: {sec: 3, nanosec: 240000000}
+- positions: [0.357201, -0.193693, 0.121521]
+  time_from_start: {sec: 3, nanosec: 250000000}
+- positions: [0.362486, -0.19712, 0.118804]
+  time_from_start: {sec: 3, nanosec: 260000000}
+- positions: [0.368778, -0.2012, 0.115569]
+  time_from_start: {sec: 3, nanosec: 270000000}
+- positions: [0.375978, -0.205869, 0.111866]
+  time_from_start: {sec: 3, nanosec: 280000000}
+- positions: [0.383994, -0.211067, 0.107744]
+  time_from_start: {sec: 3, nanosec: 290000000}
+- positions: [0.392746, -0.216742, 0.103244]
+  time_from_start: {sec: 3, nanosec: 300000000}
+- positions: [0.402159, -0.222846, 0.098404]
+  time_from_start: {sec: 3, nanosec: 311000000}
+- positions: [0.412167, -0.229336, 0.093258]
+  time_from_start: {sec: 3, nanosec: 320000000}
+- positions: [0.413383, -0.230189, 0.09257]
+  time_from_start: {sec: 3, nanosec: 330000000}
+- positions: [0.415694, -0.231811, 0.091263]
+  time_from_start: {sec: 3, nanosec: 340000000}
+- positions: [0.418989, -0.234124, 0.089399]
+  time_from_start: {sec: 3, nanosec: 350000000}
+- positions: [0.423172, -0.23706, 0.087034]
+  time_from_start: {sec: 3, nanosec: 361000000}
+- positions: [0.428152, -0.240555, 0.084217]
+  time_from_start: {sec: 3, nanosec: 371000000}
+- positions: [0.43385, -0.244555, 0.080994]
+  time_from_start: {sec: 3, nanosec: 380000000}
+- positions: [0.440195, -0.249008, 0.077406]
+  time_from_start: {sec: 3, nanosec: 390000000}
+- positions: [0.447122, -0.253869, 0.073489]
+  time_from_start: {sec: 3, nanosec: 401000000}
+- positions: [0.454571, -0.259098, 0.069275]
+  time_from_start: {sec: 3, nanosec: 410000000}
+- positions: [0.462492, -0.264658, 0.064795]
+  time_from_start: {sec: 3, nanosec: 420000000}
+- positions: [0.463409, -0.265384, 0.064185]
+  time_from_start: {sec: 3, nanosec: 430000000}
+- positions: [0.465151, -0.266764, 0.063025]
+  time_from_start: {sec: 3, nanosec: 441000000}
+- positions: [0.467727, -0.268806, 0.061309]
+  time_from_start: {sec: 3, nanosec: 450000000}
+- positions: [0.47087, -0.271297, 0.059215]
+  time_from_start: {sec: 3, nanosec: 460000000}
+- positions: [0.474616, -0.274266, 0.056721]
+  time_from_start: {sec: 3, nanosec: 471000000}
+- positions: [0.478904, -0.277664, 0.053865]
+  time_from_start: {sec: 3, nanosec: 481000000}
+- positions: [0.483679, -0.281448, 0.050684]
+  time_from_start: {sec: 3, nanosec: 491000000}
+- positions: [0.488894, -0.285581, 0.04721]
+  time_from_start: {sec: 3, nanosec: 500000000}
+- positions: [0.494504, -0.290027, 0.043474]
+  time_from_start: {sec: 3, nanosec: 511000000}
+- positions: [0.50047, -0.294755, 0.0395]
+  time_from_start: {sec: 3, nanosec: 520000000}
+- positions: [0.501101, -0.295364, 0.03895]
+  time_from_start: {sec: 3, nanosec: 530000000}
+- positions: [0.502301, -0.296521, 0.037904]
+  time_from_start: {sec: 3, nanosec: 540000000}
+- positions: [0.504011, -0.29817, 0.036413]
+  time_from_start: {sec: 3, nanosec: 551000000}
+- positions: [0.506182, -0.300264, 0.034521]
+  time_from_start: {sec: 3, nanosec: 561000000}
+- positions: [0.508767, -0.302757, 0.032267]
+  time_from_start: {sec: 3, nanosec: 570000000}
+- positions: [0.511725, -0.305609, 0.029689]
+  time_from_start: {sec: 3, nanosec: 580000000}
+- positions: [0.515019, -0.308785, 0.026818]
+  time_from_start: {sec: 3, nanosec: 590000000}
+- positions: [0.518614, -0.312252, 0.023684]
+  time_from_start: {sec: 3, nanosec: 600000000}
+- positions: [0.522481, -0.315981, 0.020313]
+  time_from_start: {sec: 3, nanosec: 610000000}
+- positions: [0.526592, -0.319946, 0.016729]
+  time_from_start: {sec: 3, nanosec: 620000000}
+- positions: [0.52695, -0.320443, 0.016226]
+  time_from_start: {sec: 3, nanosec: 631000000}
+- positions: [0.527629, -0.321389, 0.015271]
+  time_from_start: {sec: 3, nanosec: 640000000}
+- positions: [0.528597, -0.322738, 0.013908]
+  time_from_start: {sec: 3, nanosec: 650000000}
+- positions: [0.529826, -0.32445, 0.012179]
+  time_from_start: {sec: 3, nanosec: 660000000}
+- positions: [0.531289, -0.326489, 0.01012]
+  time_from_start: {sec: 3, nanosec: 670000000}
+- positions: [0.532963, -0.328821, 0.007765]
+  time_from_start: {sec: 3, nanosec: 680000000}
+- positions: [0.534827, -0.331418, 0.005142]
+  time_from_start: {sec: 3, nanosec: 690000000}
+- positions: [0.536862, -0.334254, 0.002278]
+  time_from_start: {sec: 3, nanosec: 701000000}
+- positions: [0.53905, -0.337303, -0.000802]
+  time_from_start: {sec: 3, nanosec: 710000000}
+- positions: [0.541377, -0.340545, -0.004076]
+  time_from_start: {sec: 3, nanosec: 720000000}
+- positions: [0.54147, -0.340936, -0.00454]
+  time_from_start: {sec: 3, nanosec: 730000000}
+- positions: [0.541647, -0.341679, -0.005422]
+  time_from_start: {sec: 3, nanosec: 740000000}
+- positions: [0.541898, -0.342739, -0.00668]
+  time_from_start: {sec: 3, nanosec: 750000000}
+- positions: [0.542218, -0.344083, -0.008276]
+  time_from_start: {sec: 3, nanosec: 761000000}
+- positions: [0.542598, -0.345684, -0.010176]
+  time_from_start: {sec: 3, nanosec: 770000000}
+- positions: [0.543033, -0.347516, -0.012351]
+  time_from_start: {sec: 3, nanosec: 780000000}
+- positions: [0.543517, -0.349556, -0.014772]
+  time_from_start: {sec: 3, nanosec: 790000000}
+- positions: [0.544046, -0.351782, -0.017415]
+  time_from_start: {sec: 3, nanosec: 800000000}
+- positions: [0.544615, -0.354177, -0.020258]
+  time_from_start: {sec: 3, nanosec: 810000000}
+- positions: [0.54522, -0.356723, -0.023281]
+  time_from_start: {sec: 3, nanosec: 820000000}
+- positions: [0.545058, -0.35701, -0.023712]
+  time_from_start: {sec: 3, nanosec: 830000000}
+- positions: [0.544752, -0.357555, -0.024532]
+  time_from_start: {sec: 3, nanosec: 840000000}
+- positions: [0.544314, -0.358332, -0.025701]
+  time_from_start: {sec: 3, nanosec: 850000000}
+- positions: [0.543759, -0.359318, -0.027184]
+  time_from_start: {sec: 3, nanosec: 860000000}
+- positions: [0.543098, -0.360492, -0.028951]
+  time_from_start: {sec: 3, nanosec: 870000000}
+- positions: [0.542342, -0.361835, -0.030972]
+  time_from_start: {sec: 3, nanosec: 880000000}
+- positions: [0.5415, -0.363331, -0.033222]
+  time_from_start: {sec: 3, nanosec: 890000000}
+- positions: [0.54058, -0.364964, -0.035679]
+  time_from_start: {sec: 3, nanosec: 900000000}
+- positions: [0.539591, -0.366721, -0.038322]
+  time_from_start: {sec: 3, nanosec: 911000000}
+- positions: [0.53854, -0.368588, -0.041131]
+  time_from_start: {sec: 3, nanosec: 920000000}
+- positions: [0.538135, -0.368772, -0.041534]
+  time_from_start: {sec: 3, nanosec: 930000000}
+- positions: [0.537366, -0.369123, -0.042299]
+  time_from_start: {sec: 3, nanosec: 940000000}
+- positions: [0.536269, -0.369622, -0.043391]
+  time_from_start: {sec: 3, nanosec: 950000000}
+- positions: [0.534877, -0.370256, -0.044776]
+  time_from_start: {sec: 3, nanosec: 960000000}
+- positions: [0.533219, -0.371011, -0.046426]
+  time_from_start: {sec: 3, nanosec: 970000000}
+- positions: [0.531323, -0.371875, -0.048314]
+  time_from_start: {sec: 3, nanosec: 980000000}
+- positions: [0.529211, -0.372837, -0.050415]
+  time_from_start: {sec: 3, nanosec: 990000000}
+- positions: [0.526905, -0.373887, -0.05271]
+  time_from_start: {sec: 4, nanosec: 0}
+- positions: [0.524426, -0.375017, -0.055178]
+  time_from_start: {sec: 4, nanosec: 10000000}
+- positions: [0.521789, -0.376218, -0.057801]
+  time_from_start: {sec: 4, nanosec: 20000000}
+- positions: [0.521153, -0.376301, -0.058179]
+  time_from_start: {sec: 4, nanosec: 30000000}
+- positions: [0.519945, -0.37646, -0.058895]
+  time_from_start: {sec: 4, nanosec: 40000000}
+- positions: [0.518221, -0.376686, -0.059918]
+  time_from_start: {sec: 4, nanosec: 51000000}
+- positions: [0.516035, -0.376973, -0.061215]
+  time_from_start: {sec: 4, nanosec: 60000000}
+- positions: [0.51343, -0.377315, -0.06276]
+  time_from_start: {sec: 4, nanosec: 70000000}
+- positions: [0.510451, -0.377707, -0.064528]
+  time_from_start: {sec: 4, nanosec: 80000000}
+- positions: [0.507133, -0.378142, -0.066497]
+  time_from_start: {sec: 4, nanosec: 90000000}
+- positions: [0.503511, -0.378618, -0.068645]
+  time_from_start: {sec: 4, nanosec: 100000000}
+- positions: [0.499616, -0.37913, -0.070956]
+  time_from_start: {sec: 4, nanosec: 110000000}
+- positions: [0.495474, -0.379674, -0.073414]
+  time_from_start: {sec: 4, nanosec: 120000000}
+- positions: [0.49111, -0.380247, -0.076003]
+  time_from_start: {sec: 4, nanosec: 130000000}
+- positions: [0.490288, -0.380227, -0.076339]
+  time_from_start: {sec: 4, nanosec: 140000000}
+- positions: [0.488727, -0.380191, -0.076977]
+  time_from_start: {sec: 4, nanosec: 150000000}
+- positions: [0.4865, -0.380138, -0.077888]
+  time_from_start: {sec: 4, nanosec: 160000000}
+- positions: [0.483674, -0.380072, -0.079043]
+  time_from_start: {sec: 4, nanosec: 171000000}
+- positions: [0.480227, -0.379991, -0.080453]
+  time_from_start: {sec: 4, nanosec: 180000000}
+- positions: [0.476385, -0.3799, -0.082024]
+  time_from_start: {sec: 4, nanosec: 190000000}
+- positions: [0.472105, -0.3798, -0.083774]
+  time_from_start: {sec: 4, nanosec: 200000000}
+- positions: [0.467432, -0.37969, -0.085685]
+  time_from_start: {sec: 4, nanosec: 210000000}
+- positions: [0.462404, -0.379571, -0.087741]
+  time_from_start: {sec: 4, nanosec: 220000000}
+- positions: [0.457057, -0.379446, -0.089927]
+  time_from_start: {sec: 4, nanosec: 230000000}
+- positions: [0.456029, -0.37933, -0.090245]
+  time_from_start: {sec: 4, nanosec: 240000000}
+- positions: [0.454077, -0.379111, -0.090849]
+  time_from_start: {sec: 4, nanosec: 250000000}
+- positions: [0.451292, -0.378798, -0.09171]
+  time_from_start: {sec: 4, nanosec: 260000000}
+- positions: [0.447759, -0.378401, -0.092804]
+  time_from_start: {sec: 4, nanosec: 270000000}
+- positions: [0.443551, -0.377928, -0.094105]
+  time_from_start: {sec: 4, nanosec: 280000000}
+- positions: [0.438736, -0.377386, -0.095595]
+  time_from_start: {sec: 4, nanosec: 290000000}
+- positions: [0.433375, -0.376784, -0.097253]
+  time_from_start: {sec: 4, nanosec: 300000000}
+- positions: [0.427523, -0.376126, -0.099064]
+  time_from_start: {sec: 4, nanosec: 310000000}
+- positions: [0.421229, -0.375418, -0.101011]
+  time_from_start: {sec: 4, nanosec: 320000000}
+- positions: [0.414536, -0.374666, -0.103082]
+  time_from_start: {sec: 4, nanosec: 330000000}
+- positions: [0.413326, -0.374457, -0.103381]
+  time_from_start: {sec: 4, nanosec: 340000000}
+- positions: [0.411025, -0.374059, -0.103949]
+  time_from_start: {sec: 4, nanosec: 350000000}
+- positions: [0.407745, -0.373492, -0.10476]
+  time_from_start: {sec: 4, nanosec: 360000000}
+- positions: [0.403581, -0.372772, -0.105789]
+  time_from_start: {sec: 4, nanosec: 370000000}
+- positions: [0.398624, -0.371915, -0.107014]
+  time_from_start: {sec: 4, nanosec: 380000000}
+- positions: [0.392951, -0.370934, -0.108415]
+  time_from_start: {sec: 4, nanosec: 390000000}
+- positions: [0.386636, -0.369842, -0.109976]
+  time_from_start: {sec: 4, nanosec: 400000000}
+- positions: [0.379741, -0.36865, -0.111679]
+  time_from_start: {sec: 4, nanosec: 410000000}
+- positions: [0.372325, -0.367368, -0.113512]
+  time_from_start: {sec: 4, nanosec: 420000000}
+- positions: [0.36444, -0.366004, -0.11546]
+  time_from_start: {sec: 4, nanosec: 431000000}
+- positions: [0.363069, -0.365704, -0.11574]
+  time_from_start: {sec: 4, nanosec: 440000000}
+- positions: [0.360466, -0.365132, -0.116271]
+  time_from_start: {sec: 4, nanosec: 451000000}
+- positions: [0.356752, -0.364318, -0.11703]
+  time_from_start: {sec: 4, nanosec: 461000000}
+- positions: [0.352039, -0.363284, -0.117992]
+  time_from_start: {sec: 4, nanosec: 470000000}
+- positions: [0.346426, -0.362053, -0.119137]
+  time_from_start: {sec: 4, nanosec: 480000000}
+- positions: [0.340005, -0.360645, -0.120448]
+  time_from_start: {sec: 4, nanosec: 490000000}
+- positions: [0.332855, -0.359077, -0.121908]
+  time_from_start: {sec: 4, nanosec: 500000000}
+- positions: [0.32505, -0.357365, -0.123502]
+  time_from_start: {sec: 4, nanosec: 510000000}
+- positions: [0.316655, -0.355523, -0.125215]
+  time_from_start: {sec: 4, nanosec: 520000000}
+- positions: [0.307729, -0.353566, -0.127038]
+  time_from_start: {sec: 4, nanosec: 530000000}
+- positions: [0.306225, -0.353177, -0.127298]
+  time_from_start: {sec: 4, nanosec: 540000000}
+- positions: [0.303367, -0.35244, -0.127791]
+  time_from_start: {sec: 4, nanosec: 550000000}
+- positions: [0.299291, -0.351388, -0.128495]
+  time_from_start: {sec: 4, nanosec: 560000000}
+- positions: [0.294119, -0.350053, -0.129388]
+  time_from_start: {sec: 4, nanosec: 570000000}
+- positions: [0.28796, -0.348463, -0.130452]
+  time_from_start: {sec: 4, nanosec: 580000000}
+- positions: [0.280913, -0.346644, -0.131669]
+  time_from_start: {sec: 4, nanosec: 590000000}
+- positions: [0.273066, -0.344619, -0.133024]
+  time_from_start: {sec: 4, nanosec: 600000000}
+- positions: [0.2645, -0.342408, -0.134503]
+  time_from_start: {sec: 4, nanosec: 610000000}
+- positions: [0.255287, -0.34003, -0.136094]
+  time_from_start: {sec: 4, nanosec: 620000000}
+- positions: [0.245491, -0.337501, -0.137786]
+  time_from_start: {sec: 4, nanosec: 631000000}
+- positions: [0.243881, -0.33703, -0.138025]
+  time_from_start: {sec: 4, nanosec: 640000000}
+- positions: [0.240822, -0.336134, -0.138479]
+  time_from_start: {sec: 4, nanosec: 651000000}
+- positions: [0.23646, -0.334857, -0.139127]
+  time_from_start: {sec: 4, nanosec: 660000000}
+- positions: [0.230924, -0.333235, -0.139949]
+  time_from_start: {sec: 4, nanosec: 670000000}
+- positions: [0.224331, -0.331305, -0.140928]
+  time_from_start: {sec: 4, nanosec: 680000000}
+- positions: [0.216788, -0.329096, -0.142048]
+  time_from_start: {sec: 4, nanosec: 690000000}
+- positions: [0.20839, -0.326637, -0.143295]
+  time_from_start: {sec: 4, nanosec: 700000000}
+- positions: [0.199221, -0.323952, -0.144656]
+  time_from_start: {sec: 4, nanosec: 710000000}
+- positions: [0.18936, -0.321064, -0.14612]
+  time_from_start: {sec: 4, nanosec: 721000000}
+- positions: [0.178874, -0.317993, -0.147677]
+  time_from_start: {sec: 4, nanosec: 730000000}
+- positions: [0.177188, -0.317444, -0.147895]
+  time_from_start: {sec: 4, nanosec: 740000000}
+- positions: [0.173983, -0.3164, -0.148308]
+  time_from_start: {sec: 4, nanosec: 750000000}
+- positions: [0.169412, -0.31491, -0.148899]
+  time_from_start: {sec: 4, nanosec: 760000000}
+- positions: [0.163612, -0.313021, -0.149647]
+  time_from_start: {sec: 4, nanosec: 770000000}
+- positions: [0.156705, -0.31077, -0.150539]
+  time_from_start: {sec: 4, nanosec: 780000000}
+- positions: [0.148802, -0.308195, -0.151559]
+  time_from_start: {sec: 4, nanosec: 790000000}
+- positions: [0.140003, -0.305329, -0.152695]
+  time_from_start: {sec: 4, nanosec: 800000000}
+- positions: [0.130397, -0.302199, -0.153935]
+  time_from_start: {sec: 4, nanosec: 810000000}
+- positions: [0.120065, -0.298833, -0.155269]
+  time_from_start: {sec: 4, nanosec: 821000000}
+- positions: [0.109079, -0.295253, -0.156687]
+  time_from_start: {sec: 4, nanosec: 830000000}
+- positions: [0.107345, -0.294584, -0.156883]
+  time_from_start: {sec: 4, nanosec: 840000000}
+- positions: [0.104051, -0.293407, -0.157255]
+  time_from_start: {sec: 4, nanosec: 850000000}
+- positions: [0.099351, -0.291726, -0.157786]
+  time_from_start: {sec: 4, nanosec: 860000000}
+- positions: [0.093388, -0.289591, -0.15846]
+  time_from_start: {sec: 4, nanosec: 870000000}
+- positions: [0.086286, -0.287047, -0.159262]
+  time_from_start: {sec: 4, nanosec: 880000000}
+- positions: [0.078161, -0.284135, -0.16018]
+  time_from_start: {sec: 4, nanosec: 890000000}
+- positions: [0.069114, -0.280893, -0.161203]
+  time_from_start: {sec: 4, nanosec: 900000000}
+- positions: [0.059238, -0.277353, -0.162318]
+  time_from_start: {sec: 4, nanosec: 910000000}
+- positions: [0.048615, -0.273545, -0.163519]
+  time_from_start: {sec: 4, nanosec: 920000000}
+- positions: [0.037321, -0.269496, -0.164795]
+  time_from_start: {sec: 4, nanosec: 930000000}
+- positions: [0.03557, -0.268708, -0.164968]
+  time_from_start: {sec: 4, nanosec: 940000000}
+- positions: [0.032243, -0.267411, -0.165298]
+  time_from_start: {sec: 4, nanosec: 950000000}
+- positions: [0.027497, -0.265556, -0.165769]
+  time_from_start: {sec: 4, nanosec: 960000000}
+- positions: [0.021475, -0.263199, -0.166366]
+  time_from_start: {sec: 4, nanosec: 971000000}
+- positions: [0.014304, -0.260389, -0.167077]
+  time_from_start: {sec: 4, nanosec: 980000000}
+- positions: [0.0061, -0.257173, -0.167891]
+  time_from_start: {sec: 4, nanosec: 990000000}
+- positions: [-0.003036, -0.25359, -0.168797]
+  time_from_start: {sec: 5, nanosec: 0}
+- positions: [-0.013009, -0.249678, -0.169786]
+  time_from_start: {sec: 5, nanosec: 10000000}
+- positions: [-0.023735, -0.245469, -0.170849]
+  time_from_start: {sec: 5, nanosec: 20000000}
+- positions: [-0.035141, -0.240994, -0.17198]
+  time_from_start: {sec: 5, nanosec: 30000000}
+- positions: [-0.036878, -0.240098, -0.172131]
+  time_from_start: {sec: 5, nanosec: 40000000}
+- positions: [-0.04018, -0.238694, -0.172418]
+  time_from_start: {sec: 5, nanosec: 50000000}
+- positions: [-0.04489, -0.236684, -0.172827]
+  time_from_start: {sec: 5, nanosec: 60000000}
+- positions: [-0.050867, -0.234129, -0.173346]
+  time_from_start: {sec: 5, nanosec: 70000000}
+- positions: [-0.057983, -0.231082, -0.173964]
+  time_from_start: {sec: 5, nanosec: 81000000}
+- positions: [-0.066126, -0.227594, -0.174671]
+  time_from_start: {sec: 5, nanosec: 90000000}
+- positions: [-0.075193, -0.223708, -0.175459]
+  time_from_start: {sec: 5, nanosec: 100000000}
+- positions: [-0.085091, -0.219464, -0.176318]
+  time_from_start: {sec: 5, nanosec: 110000000}
+- positions: [-0.095736, -0.214898, -0.177243]
+  time_from_start: {sec: 5, nanosec: 120000000}
+- positions: [-0.107056, -0.210041, -0.178226]
+  time_from_start: {sec: 5, nanosec: 130000000}
+- positions: [-0.108751, -0.209048, -0.178354]
+  time_from_start: {sec: 5, nanosec: 140000000}
+- positions: [-0.111973, -0.207551, -0.178597]
+  time_from_start: {sec: 5, nanosec: 150000000}
+- positions: [-0.116568, -0.205405, -0.178943]
+  time_from_start: {sec: 5, nanosec: 160000000}
+- positions: [-0.122399, -0.202676, -0.179383]
+  time_from_start: {sec: 5, nanosec: 170000000}
+- positions: [-0.129343, -0.199422, -0.179907]
+  time_from_start: {sec: 5, nanosec: 180000000}
+- positions: [-0.137288, -0.195694, -0.180506]
+  time_from_start: {sec: 5, nanosec: 190000000}
+- positions: [-0.146134, -0.191542, -0.181173]
+  time_from_start: {sec: 5, nanosec: 200000000}
+- positions: [-0.155791, -0.187006, -0.181902]
+  time_from_start: {sec: 5, nanosec: 210000000}
+- positions: [-0.166178, -0.182126, -0.182685]
+  time_from_start: {sec: 5, nanosec: 220000000}
+- positions: [-0.177221, -0.176935, -0.183518]
+  time_from_start: {sec: 5, nanosec: 230000000}
+- positions: [-0.178845, -0.175858, -0.183623]
+  time_from_start: {sec: 5, nanosec: 241000000}
+- positions: [-0.18193, -0.174283, -0.183821]
+  time_from_start: {sec: 5, nanosec: 250000000}
+- positions: [-0.18633, -0.172024, -0.184104]
+  time_from_start: {sec: 5, nanosec: 260000000}
+- positions: [-0.191914, -0.169149, -0.184464]
+  time_from_start: {sec: 5, nanosec: 270000000}
+- positions: [-0.198563, -0.16572, -0.184892]
+  time_from_start: {sec: 5, nanosec: 281000000}
+- positions: [-0.206171, -0.161793, -0.185381]
+  time_from_start: {sec: 5, nanosec: 290000000}
+- positions: [-0.214642, -0.157417, -0.185926]
+  time_from_start: {sec: 5, nanosec: 301000000}
+- positions: [-0.22389, -0.152637, -0.186522]
+  time_from_start: {sec: 5, nanosec: 310000000}
+- positions: [-0.233836, -0.147494, -0.187162]
+  time_from_start: {sec: 5, nanosec: 320000000}
+- positions: [-0.244412, -0.142023, -0.187842]
+  time_from_start: {sec: 5, nanosec: 330000000}
+- positions: [-0.245935, -0.14086, -0.187923]
+  time_from_start: {sec: 5, nanosec: 340000000}
+- positions: [-0.248829, -0.139225, -0.188077]
+  time_from_start: {sec: 5, nanosec: 350000000}
+- positions: [-0.252956, -0.136878, -0.188296]
+  time_from_start: {sec: 5, nanosec: 360000000}
+- positions: [-0.258194, -0.13389, -0.188574]
+  time_from_start: {sec: 5, nanosec: 370000000}
+- positions: [-0.264431, -0.130326, -0.188904]
+  time_from_start: {sec: 5, nanosec: 380000000}
+- positions: [-0.271568, -0.126242, -0.189283]
+  time_from_start: {sec: 5, nanosec: 390000000}
+- positions: [-0.279514, -0.12169, -0.189705]
+  time_from_start: {sec: 5, nanosec: 400000000}
+- positions: [-0.288189, -0.116719, -0.190165]
+  time_from_start: {sec: 5, nanosec: 410000000}
+- positions: [-0.297519, -0.111369, -0.19066]
+  time_from_start: {sec: 5, nanosec: 420000000}
+- positions: [-0.307439, -0.105678, -0.191186]
+  time_from_start: {sec: 5, nanosec: 430000000}
+- positions: [-0.308836, -0.104437, -0.191243]
+  time_from_start: {sec: 5, nanosec: 440000000}
+- positions: [-0.311489, -0.102759, -0.191352]
+  time_from_start: {sec: 5, nanosec: 450000000}
+- positions: [-0.315273, -0.100348, -0.191506]
+  time_from_start: {sec: 5, nanosec: 460000000}
+- positions: [-0.320076, -0.097278, -0.191702]
+  time_from_start: {sec: 5, nanosec: 470000000}
+- positions: [-0.325795, -0.093614, -0.191935]
+  time_from_start: {sec: 5, nanosec: 480000000}
+- positions: [-0.332338, -0.089415, -0.192202]
+  time_from_start: {sec: 5, nanosec: 490000000}
+- positions: [-0.339624, -0.084736, -0.192499]
+  time_from_start: {sec: 5, nanosec: 501000000}
+- positions: [-0.347578, -0.079623, -0.192823]
+  time_from_start: {sec: 5, nanosec: 511000000}
+- positions: [-0.356132, -0.074121, -0.193172]
+  time_from_start: {sec: 5, nanosec: 520000000}
+- positions: [-0.365228, -0.068268, -0.193543]
+  time_from_start: {sec: 5, nanosec: 530000000}
+- positions: [-0.366474, -0.066975, -0.193576]
+  time_from_start: {sec: 5, nanosec: 540000000}
+- positions: [-0.368842, -0.06527, -0.193639]
+  time_from_start: {sec: 5, nanosec: 550000000}
+- positions: [-0.372219, -0.062819, -0.193728]
+  time_from_start: {sec: 5, nanosec: 560000000}
+- positions: [-0.376505, -0.059696, -0.193841]
+  time_from_start: {sec: 5, nanosec: 570000000}
+- positions: [-0.381608, -0.055969, -0.193976]
+  time_from_start: {sec: 5, nanosec: 580000000}
+- positions: [-0.387447, -0.051697, -0.194131]
+  time_from_start: {sec: 5, nanosec: 590000000}
+- positions: [-0.393949, -0.046936, -0.194302]
+  time_from_start: {sec: 5, nanosec: 601000000}
+- positions: [-0.401046, -0.041734, -0.19449]
+  time_from_start: {sec: 5, nanosec: 610000000}
+- positions: [-0.40868, -0.036135, -0.194692]
+  time_from_start: {sec: 5, nanosec: 620000000}
+- positions: [-0.416797, -0.030179, -0.194907]
+  time_from_start: {sec: 5, nanosec: 630000000}
+- positions: [-0.417872, -0.02886, -0.194916]
+  time_from_start: {sec: 5, nanosec: 640000000}
+- positions: [-0.419914, -0.027144, -0.194932]
+  time_from_start: {sec: 5, nanosec: 651000000}
+- positions: [-0.422826, -0.024676, -0.194957]
+  time_from_start: {sec: 5, nanosec: 660000000}
+- positions: [-0.426523, -0.021531, -0.194987]
+  time_from_start: {sec: 5, nanosec: 670000000}
+- positions: [-0.430924, -0.017777, -0.195024]
+  time_from_start: {sec: 5, nanosec: 680000000}
+- positions: [-0.43596, -0.013474, -0.195065]
+  time_from_start: {sec: 5, nanosec: 690000000}
+- positions: [-0.441567, -0.008677, -0.195112]
+  time_from_start: {sec: 5, nanosec: 700000000}
+- positions: [-0.447688, -0.003437, -0.195162]
+  time_from_start: {sec: 5, nanosec: 710000000}
+- positions: [-0.454272, 0.002204, -0.195217]
+  time_from_start: {sec: 5, nanosec: 720000000}
+- positions: [-0.461272, 0.008204, -0.195275]
+  time_from_start: {sec: 5, nanosec: 730000000}
+- positions: [-0.462157, 0.009522, -0.195259]
+  time_from_start: {sec: 5, nanosec: 740000000}
+- positions: [-0.46384, 0.011235, -0.19523]
+  time_from_start: {sec: 5, nanosec: 750000000}
+- positions: [-0.466239, 0.0137, -0.195189]
+  time_from_start: {sec: 5, nanosec: 760000000}
+- positions: [-0.469284, 0.016841, -0.195136]
+  time_from_start: {sec: 5, nanosec: 770000000}
+- positions: [-0.47291, 0.02059, -0.195074]
+  time_from_start: {sec: 5, nanosec: 780000000}
+- positions: [-0.477059, 0.024888, -0.195002]
+  time_from_start: {sec: 5, nanosec: 790000000}
+- positions: [-0.481678, 0.029678, -0.194922]
+  time_from_start: {sec: 5, nanosec: 800000000}
+- positions: [-0.486721, 0.034911, -0.194835]
+  time_from_start: {sec: 5, nanosec: 810000000}
+- positions: [-0.492145, 0.040544, -0.194741]
+  time_from_start: {sec: 5, nanosec: 821000000}
+- positions: [-0.497912, 0.046537, -0.194642]
+  time_from_start: {sec: 5, nanosec: 830000000}
+- positions: [-0.498593, 0.047828, -0.194602]
+  time_from_start: {sec: 5, nanosec: 840000000}
+- positions: [-0.499885, 0.049523, -0.194527]
+  time_from_start: {sec: 5, nanosec: 850000000}
+- positions: [-0.501729, 0.05196, -0.19442]
+  time_from_start: {sec: 5, nanosec: 860000000}
+- positions: [-0.504069, 0.055066, -0.194284]
+  time_from_start: {sec: 5, nanosec: 871000000}
+- positions: [-0.506856, 0.058773, -0.194123]
+  time_from_start: {sec: 5, nanosec: 880000000}
+- positions: [-0.510044, 0.063022, -0.193938]
+  time_from_start: {sec: 5, nanosec: 890000000}
+- positions: [-0.513593, 0.067758, -0.193731]
+  time_from_start: {sec: 5, nanosec: 900000000}
+- positions: [-0.517469, 0.072932, -0.193507]
+  time_from_start: {sec: 5, nanosec: 910000000}
+- positions: [-0.521637, 0.078501, -0.193265]
+  time_from_start: {sec: 5, nanosec: 920000000}
+- positions: [-0.526068, 0.084425, -0.193007]
+  time_from_start: {sec: 5, nanosec: 930000000}
+- positions: [-0.526532, 0.085662, -0.192944]
+  time_from_start: {sec: 5, nanosec: 940000000}
+- positions: [-0.527412, 0.087321, -0.192823]
+  time_from_start: {sec: 5, nanosec: 950000000}
+- positions: [-0.528668, 0.089706, -0.192651]
+  time_from_start: {sec: 5, nanosec: 960000000}
+- positions: [-0.530262, 0.092743, -0.192433]
+  time_from_start: {sec: 5, nanosec: 970000000}
+- positions: [-0.532159, 0.096368, -0.192173]
+  time_from_start: {sec: 5, nanosec: 980000000}
+- positions: [-0.534331, 0.100522, -0.191875]
+  time_from_start: {sec: 5, nanosec: 991000000}
+- positions: [-0.536748, 0.105151, -0.191544]
+  time_from_start: {sec: 6, nanosec: 0}
+- positions: [-0.539387, 0.110209, -0.191182]
+  time_from_start: {sec: 6, nanosec: 11000000}
+- positions: [-0.542226, 0.115653, -0.190793]
+  time_from_start: {sec: 6, nanosec: 20000000}
+- positions: [-0.545244, 0.121443, -0.19038]
+  time_from_start: {sec: 6, nanosec: 30000000}
+- positions: [-0.548424, 0.127546, -0.189944]
+  time_from_start: {sec: 6, nanosec: 40000000}
+- positions: [-0.548642, 0.128736, -0.189859]
+  time_from_start: {sec: 6, nanosec: 50000000}
+- positions: [-0.549054, 0.130259, -0.189699]
+  time_from_start: {sec: 6, nanosec: 60000000}
+- positions: [-0.549643, 0.132451, -0.18947]
+  time_from_start: {sec: 6, nanosec: 71000000}
+- positions: [-0.55039, 0.135244, -0.18918]
+  time_from_start: {sec: 6, nanosec: 80000000}
+- positions: [-0.55128, 0.13858, -0.188834]
+  time_from_start: {sec: 6, nanosec: 90000000}
+- positions: [-0.552298, 0.142402, -0.188438]
+  time_from_start: {sec: 6, nanosec: 100000000}
+- positions: [-0.553431, 0.146664, -0.187998]
+  time_from_start: {sec: 6, nanosec: 110000000}
+- positions: [-0.554668, 0.15132, -0.187517]
+  time_from_start: {sec: 6, nanosec: 120000000}
+- positions: [-0.555999, 0.156332, -0.186999]
+  time_from_start: {sec: 6, nanosec: 130000000}
+- positions: [-0.557414, 0.161663, -0.186449]
+  time_from_start: {sec: 6, nanosec: 140000000}
+- positions: [-0.557408, 0.162668, -0.18634]
+  time_from_start: {sec: 6, nanosec: 150000000}
+- positions: [-0.557395, 0.164156, -0.186133]
+  time_from_start: {sec: 6, nanosec: 160000000}
+- positions: [-0.557378, 0.16629, -0.185838]
+  time_from_start: {sec: 6, nanosec: 170000000}
+- positions: [-0.557355, 0.169005, -0.185463]
+  time_from_start: {sec: 6, nanosec: 180000000}
+- positions: [-0.557328, 0.172242, -0.185017]
+  time_from_start: {sec: 6, nanosec: 190000000}
+- positions: [-0.557298, 0.17595, -0.184506]
+  time_from_start: {sec: 6, nanosec: 200000000}
+- positions: [-0.557264, 0.180082, -0.183937]
+  time_from_start: {sec: 6, nanosec: 210000000}
+- positions: [-0.557227, 0.184595, -0.183316]
+  time_from_start: {sec: 6, nanosec: 220000000}
+- positions: [-0.557187, 0.189451, -0.182648]
+  time_from_start: {sec: 6, nanosec: 231000000}
+- positions: [-0.557144, 0.194695, -0.181927]
+  time_from_start: {sec: 6, nanosec: 240000000}
+- positions: [-0.556913, 0.195637, -0.181794]
+  time_from_start: {sec: 6, nanosec: 251000000}
+- positions: [-0.556473, 0.197053, -0.181542]
+  time_from_start: {sec: 6, nanosec: 260000000}
+- positions: [-0.555847, 0.199083, -0.181182]
+  time_from_start: {sec: 6, nanosec: 270000000}
+- positions: [-0.555051, 0.201665, -0.180726]
+  time_from_start: {sec: 6, nanosec: 280000000}
+- positions: [-0.554104, 0.204744, -0.180182]
+  time_from_start: {sec: 6, nanosec: 290000000}
+- positions: [-0.553021, 0.20827, -0.179559]
+  time_from_start: {sec: 6, nanosec: 300000000}
+- positions: [-0.551814, 0.212199, -0.178867]
+  time_from_start: {sec: 6, nanosec: 310000000}
+- positions: [-0.550497, 0.21649, -0.17811]
+  time_from_start: {sec: 6, nanosec: 320000000}
+- positions: [-0.549081, 0.221107, -0.177297]
+  time_from_start: {sec: 6, nanosec: 331000000}
+- positions: [-0.547551, 0.226094, -0.176419]
+  time_from_start: {sec: 6, nanosec: 340000000}
+- positions: [-0.547098, 0.226947, -0.176262]
+  time_from_start: {sec: 6, nanosec: 350000000}
+- positions: [-0.546236, 0.228275, -0.175966]
+  time_from_start: {sec: 6, nanosec: 360000000}
+- positions: [-0.545008, 0.230176, -0.175543]
+  time_from_start: {sec: 6, nanosec: 370000000}
+- positions: [-0.543448, 0.232593, -0.175006]
+  time_from_start: {sec: 6, nanosec: 380000000}
+- positions: [-0.541591, 0.235475, -0.174366]
+  time_from_start: {sec: 6, nanosec: 390000000}
+- positions: [-0.539467, 0.238775, -0.173635]
+  time_from_start: {sec: 6, nanosec: 400000000}
+- positions: [-0.537101, 0.242451, -0.17282]
+  time_from_start: {sec: 6, nanosec: 410000000}
+- positions: [-0.534519, 0.246466, -0.171931]
+  time_from_start: {sec: 6, nanosec: 420000000}
+- positions: [-0.531741, 0.250786, -0.170974]
+  time_from_start: {sec: 6, nanosec: 430000000}
+- positions: [-0.528788, 0.25538, -0.169957]
+  time_from_start: {sec: 6, nanosec: 440000000}
+- positions: [-0.528119, 0.256126, -0.169778]
+  time_from_start: {sec: 6, nanosec: 450000000}
+- positions: [-0.526849, 0.25735, -0.169438]
+  time_from_start: {sec: 6, nanosec: 460000000}
+- positions: [-0.525037, 0.2591, -0.168953]
+  time_from_start: {sec: 6, nanosec: 470000000}
+- positions: [-0.522738, 0.261324, -0.168338]
+  time_from_start: {sec: 6, nanosec: 480000000}
+- positions: [-0.52, 0.263975, -0.167605]
+  time_from_start: {sec: 6, nanosec: 491000000}
+- positions: [-0.516867, 0.26701, -0.166766]
+  time_from_start: {sec: 6, nanosec: 500000000}
+- positions: [-0.51338, 0.27039, -0.165832]
+  time_from_start: {sec: 6, nanosec: 510000000}
+- positions: [-0.509572, 0.274081, -0.164813]
+  time_from_start: {sec: 6, nanosec: 520000000}
+- positions: [-0.505476, 0.278053, -0.163717]
+  time_from_start: {sec: 6, nanosec: 530000000}
+- positions: [-0.501122, 0.282276, -0.162551]
+  time_from_start: {sec: 6, nanosec: 540000000}
+- positions: [-0.500249, 0.28291, -0.162349]
+  time_from_start: {sec: 6, nanosec: 550000000}
+- positions: [-0.498591, 0.284014, -0.161967]
+  time_from_start: {sec: 6, nanosec: 560000000}
+- positions: [-0.496226, 0.285592, -0.161422]
+  time_from_start: {sec: 6, nanosec: 570000000}
+- positions: [-0.493225, 0.287596, -0.16073]
+  time_from_start: {sec: 6, nanosec: 580000000}
+- positions: [-0.489651, 0.289984, -0.159905]
+  time_from_start: {sec: 6, nanosec: 590000000}
+- positions: [-0.485561, 0.292716, -0.158962]
+  time_from_start: {sec: 6, nanosec: 600000000}
+- positions: [-0.481008, 0.29576, -0.157912]
+  time_from_start: {sec: 6, nanosec: 610000000}
+- positions: [-0.476038, 0.299083, -0.156766]
+  time_from_start: {sec: 6, nanosec: 620000000}
+- positions: [-0.470691, 0.302657, -0.155533]
+  time_from_start: {sec: 6, nanosec: 630000000}
+- positions: [-0.465007, 0.306458, -0.154222]
+  time_from_start: {sec: 6, nanosec: 640000000}
+- positions: [-0.463944, 0.306972, -0.153999]
+  time_from_start: {sec: 6, nanosec: 650000000}
+- positions: [-0.461924, 0.307945, -0.153575]
+  time_from_start: {sec: 6, nanosec: 661000000}
+- positions: [-0.459042, 0.309333, -0.152971]
+  time_from_start: {sec: 6, nanosec: 670000000}
+- positions: [-0.455386, 0.311094, -0.152204]
+  time_from_start: {sec: 6, nanosec: 680000000}
+- positions: [-0.451031, 0.313191, -0.15129]
+  time_from_start: {sec: 6, nanosec: 690000000}
+- positions: [-0.446049, 0.315591, -0.150245]
+  time_from_start: {sec: 6, nanosec: 700000000}
+- positions: [-0.440502, 0.318263, -0.149081]
+  time_from_start: {sec: 6, nanosec: 710000000}
+- positions: [-0.434447, 0.32118, -0.14781]
+  time_from_start: {sec: 6, nanosec: 721000000}
+- positions: [-0.427933, 0.324317, -0.146444]
+  time_from_start: {sec: 6, nanosec: 730000000}
+- positions: [-0.421008, 0.327653, -0.144991]
+  time_from_start: {sec: 6, nanosec: 740000000}
+- positions: [-0.419771, 0.328087, -0.144746]
+  time_from_start: {sec: 6, nanosec: 750000000}
+- positions: [-0.417422, 0.328913, -0.144282]
+  time_from_start: {sec: 6, nanosec: 760000000}
+- positions: [-0.41407, 0.330091, -0.143619]
+  time_from_start: {sec: 6, nanosec: 770000000}
+- positions: [-0.409817, 0.331585, -0.142779]
+  time_from_start: {sec: 6, nanosec: 780000000}
+- positions: [-0.404753, 0.333365, -0.141778]
+  time_from_start: {sec: 6, nanosec: 790000000}
+- positions: [-0.398959, 0.335401, -0.140633]
+  time_from_start: {sec: 6, nanosec: 800000000}
+- positions: [-0.392507, 0.337669, -0.139357]
+  time_from_start: {sec: 6, nanosec: 810000000}
+- positions: [-0.385464, 0.340144, -0.137965]
+  time_from_start: {sec: 6, nanosec: 820000000}
+- positions: [-0.377888, 0.342806, -0.136468]
+  time_from_start: {sec: 6, nanosec: 830000000}
+- positions: [-0.369833, 0.345637, -0.134876]
+  time_from_start: {sec: 6, nanosec: 840000000}
+- positions: [-0.368444, 0.345989, -0.134611]
+  time_from_start: {sec: 6, nanosec: 850000000}
+- positions: [-0.365805, 0.346658, -0.134107]
+  time_from_start: {sec: 6, nanosec: 860000000}
+- positions: [-0.362041, 0.347611, -0.133389]
+  time_from_start: {sec: 6, nanosec: 870000000}
+- positions: [-0.357265, 0.348821, -0.132478]
+  time_from_start: {sec: 6, nanosec: 880000000}
+- positions: [-0.351577, 0.350263, -0.131392]
+  time_from_start: {sec: 6, nanosec: 890000000}
+- positions: [-0.345069, 0.351912, -0.13015]
+  time_from_start: {sec: 6, nanosec: 900000000}
+- positions: [-0.337823, 0.353747, -0.128767]
+  time_from_start: {sec: 6, nanosec: 910000000}
+- positions: [-0.329913, 0.355752, -0.127258]
+  time_from_start: {sec: 6, nanosec: 921000000}
+- positions: [-0.321405, 0.357907, -0.125634]
+  time_from_start: {sec: 6, nanosec: 930000000}
+- positions: [-0.312358, 0.3602, -0.123908]
+  time_from_start: {sec: 6, nanosec: 940000000}
+- positions: [-0.310842, 0.360465, -0.123623]
+  time_from_start: {sec: 6, nanosec: 950000000}
+- positions: [-0.307962, 0.360968, -0.123082]
+  time_from_start: {sec: 6, nanosec: 960000000}
+- positions: [-0.303853, 0.361687, -0.122311]
+  time_from_start: {sec: 6, nanosec: 970000000}
+- positions: [-0.298639, 0.362599, -0.121332]
+  time_from_start: {sec: 6, nanosec: 980000000}
+- positions: [-0.29243, 0.363685, -0.120166]
+  time_from_start: {sec: 6, nanosec: 990000000}
+- positions: [-0.285326, 0.364927, -0.118832]
+  time_from_start: {sec: 7, nanosec: 1000000}
+- positions: [-0.277416, 0.366311, -0.117346]
+  time_from_start: {sec: 7, nanosec: 10000000}
+- positions: [-0.268781, 0.367821, -0.115725]
+  time_from_start: {sec: 7, nanosec: 20000000}
+- positions: [-0.259493, 0.369445, -0.113981]
+  time_from_start: {sec: 7, nanosec: 31000000}
+- positions: [-0.249618, 0.371172, -0.112126]
+  time_from_start: {sec: 7, nanosec: 40000000}
+- positions: [-0.248, 0.371348, -0.111823]
+  time_from_start: {sec: 7, nanosec: 50000000}
+- positions: [-0.244926, 0.371681, -0.111246]
+  time_from_start: {sec: 7, nanosec: 60000000}
+- positions: [-0.240541, 0.372157, -0.110423]
+  time_from_start: {sec: 7, nanosec: 70000000}
+- positions: [-0.234977, 0.37276, -0.109378]
+  time_from_start: {sec: 7, nanosec: 80000000}
+- positions: [-0.228351, 0.373479, -0.108135]
+  time_from_start: {sec: 7, nanosec: 91000000}
+- positions: [-0.220608, 0.374319, -0.106681]
+  time_from_start: {sec: 7, nanosec: 100000000}
+- positions: [-0.212183, 0.375232, -0.1051]
+  time_from_start: {sec: 7, nanosec: 111000000}
+- positions: [-0.202983, 0.37623, -0.103373]
+  time_from_start: {sec: 7, nanosec: 120000000}
+- positions: [-0.193084, 0.377304, -0.101516]
+  time_from_start: {sec: 7, nanosec: 130000000}
+- positions: [-0.182558, 0.378446, -0.09954]
+  time_from_start: {sec: 7, nanosec: 141000000}
+- positions: [-0.180866, 0.378529, -0.099218]
+  time_from_start: {sec: 7, nanosec: 150000000}
+- positions: [-0.177652, 0.378689, -0.098607]
+  time_from_start: {sec: 7, nanosec: 160000000}
+- positions: [-0.173067, 0.378916, -0.097735]
+  time_from_start: {sec: 7, nanosec: 170000000}
+- positions: [-0.167249, 0.379204, -0.096628]
+  time_from_start: {sec: 7, nanosec: 180000000}
+- positions: [-0.160321, 0.379547, -0.095311]
+  time_from_start: {sec: 7, nanosec: 190000000}
+- positions: [-0.152394, 0.37994, -0.093803]
+  time_from_start: {sec: 7, nanosec: 200000000}
+- positions: [-0.143569, 0.380377, -0.092125]
+  time_from_start: {sec: 7, nanosec: 210000000}
+- positions: [-0.133933, 0.380854, -0.090292]
+  time_from_start: {sec: 7, nanosec: 221000000}
+- positions: [-0.12357, 0.381368, -0.088321]
+  time_from_start: {sec: 7, nanosec: 230000000}
+- positions: [-0.112551, 0.381914, -0.086226]
+  time_from_start: {sec: 7, nanosec: 240000000}
+- positions: [-0.110813, 0.381905, -0.085886]
+  time_from_start: {sec: 7, nanosec: 251000000}
+- positions: [-0.107511, 0.381888, -0.085242]
+  time_from_start: {sec: 7, nanosec: 260000000}
+- positions: [-0.1028, 0.381864, -0.084322]
+  time_from_start: {sec: 7, nanosec: 270000000}
+- positions: [-0.096823, 0.381834, -0.083156]
+  time_from_start: {sec: 7, nanosec: 280000000}
+- positions: [-0.089705, 0.381798, -0.081766]
+  time_from_start: {sec: 7, nanosec: 290000000}
+- positions: [-0.08156, 0.381757, -0.080177]
+  time_from_start: {sec: 7, nanosec: 300000000}
+- positions: [-0.072492, 0.381711, -0.078407]
+  time_from_start: {sec: 7, nanosec: 311000000}
+- positions: [-0.062593, 0.38166, -0.076475]
+  time_from_start: {sec: 7, nanosec: 320000000}
+- positions: [-0.051945, 0.381606, -0.074396]
+  time_from_start: {sec: 7, nanosec: 330000000}
+- positions: [-0.040624, 0.381549, -0.072187]
+  time_from_start: {sec: 7, nanosec: 341000000}
+- positions: [-0.038868, 0.381447, -0.071831]
+  time_from_start: {sec: 7, nanosec: 350000000}
+- positions: [-0.035533, 0.381254, -0.071154]
+  time_from_start: {sec: 7, nanosec: 360000000}
+- positions: [-0.030775, 0.380979, -0.070189]
+  time_from_start: {sec: 7, nanosec: 370000000}
+- positions: [-0.024737, 0.38063, -0.068965]
+  time_from_start: {sec: 7, nanosec: 380000000}
+- positions: [-0.017548, 0.380214, -0.067507]
+  time_from_start: {sec: 7, nanosec: 390000000}
+- positions: [-0.009322, 0.379738, -0.065838]
+  time_from_start: {sec: 7, nanosec: 401000000}
+- positions: [-0.000163, 0.379208, -0.063981]
+  time_from_start: {sec: 7, nanosec: 410000000}
+- positions: [0.009836, 0.378629, -0.061953]
+  time_from_start: {sec: 7, nanosec: 420000000}
+- positions: [0.02059, 0.378007, -0.059772]
+  time_from_start: {sec: 7, nanosec: 430000000}
+- positions: [0.032025, 0.377345, -0.057453]
+  time_from_start: {sec: 7, nanosec: 440000000}
+- positions: [0.033767, 0.377152, -0.057081]
+  time_from_start: {sec: 7, nanosec: 450000000}
+- positions: [0.037076, 0.376785, -0.056375]
+  time_from_start: {sec: 7, nanosec: 460000000}
+- positions: [0.041796, 0.376261, -0.055368]
+  time_from_start: {sec: 7, nanosec: 470000000}
+- positions: [0.047787, 0.375597, -0.05409]
+  time_from_start: {sec: 7, nanosec: 480000000}
+- positions: [0.05492, 0.374806, -0.052568]
+  time_from_start: {sec: 7, nanosec: 490000000}
+- positions: [0.063081, 0.373901, -0.050827]
+  time_from_start: {sec: 7, nanosec: 500000000}
+- positions: [0.072169, 0.372893, -0.048888]
+  time_from_start: {sec: 7, nanosec: 510000000}
+- positions: [0.082089, 0.371793, -0.046772]
+  time_from_start: {sec: 7, nanosec: 520000000}
+- positions: [0.092759, 0.370609, -0.044495]
+  time_from_start: {sec: 7, nanosec: 530000000}
+- positions: [0.104104, 0.369351, -0.042075]
+  time_from_start: {sec: 7, nanosec: 540000000}
+- positions: [0.105803, 0.369068, -0.041688]
+  time_from_start: {sec: 7, nanosec: 550000000}
+- positions: [0.109031, 0.368531, -0.040954]
+  time_from_start: {sec: 7, nanosec: 560000000}
+- positions: [0.113634, 0.367764, -0.039907]
+  time_from_start: {sec: 7, nanosec: 570000000}
+- positions: [0.119476, 0.366792, -0.038579]
+  time_from_start: {sec: 7, nanosec: 580000000}
+- positions: [0.126432, 0.365633, -0.036997]
+  time_from_start: {sec: 7, nanosec: 590000000}
+- positions: [0.134392, 0.364308, -0.035187]
+  time_from_start: {sec: 7, nanosec: 600000000}
+- positions: [0.143254, 0.362832, -0.033171]
+  time_from_start: {sec: 7, nanosec: 610000000}
+- positions: [0.152928, 0.361221, -0.030971]
+  time_from_start: {sec: 7, nanosec: 620000000}
+- positions: [0.163334, 0.359488, -0.028605]
+  time_from_start: {sec: 7, nanosec: 631000000}
+- positions: [0.174398, 0.357646, -0.026089]
+  time_from_start: {sec: 7, nanosec: 640000000}
+- positions: [0.176025, 0.357276, -0.025689]
+  time_from_start: {sec: 7, nanosec: 650000000}
+- positions: [0.179115, 0.356574, -0.024929]
+  time_from_start: {sec: 7, nanosec: 660000000}
+- positions: [0.183524, 0.355572, -0.023845]
+  time_from_start: {sec: 7, nanosec: 670000000}
+- positions: [0.189118, 0.3543, -0.022469]
+  time_from_start: {sec: 7, nanosec: 681000000}
+- positions: [0.195779, 0.352786, -0.020831]
+  time_from_start: {sec: 7, nanosec: 690000000}
+- positions: [0.203401, 0.351054, -0.018957]
+  time_from_start: {sec: 7, nanosec: 700000000}
+- positions: [0.211887, 0.349125, -0.01687]
+  time_from_start: {sec: 7, nanosec: 710000000}
+- positions: [0.221151, 0.34702, -0.014592]
+  time_from_start: {sec: 7, nanosec: 720000000}
+- positions: [0.231116, 0.344755, -0.012142]
+  time_from_start: {sec: 7, nanosec: 730000000}
+- positions: [0.24171, 0.342347, -0.009537]
+  time_from_start: {sec: 7, nanosec: 740000000}
+- positions: [0.243238, 0.341894, -0.009124]
+  time_from_start: {sec: 7, nanosec: 751000000}
+- positions: [0.246293, 0.340988, -0.008298]
+  time_from_start: {sec: 7, nanosec: 760000000}
+- positions: [0.250417, 0.339765, -0.007184]
+  time_from_start: {sec: 7, nanosec: 770000000}
+- positions: [0.255656, 0.338211, -0.005768]
+  time_from_start: {sec: 7, nanosec: 780000000}
+- positions: [0.261899, 0.336359, -0.004081]
+  time_from_start: {sec: 7, nanosec: 790000000}
+- positions: [0.269045, 0.33424, -0.002149]
+  time_from_start: {sec: 7, nanosec: 800000000}
+- positions: [0.277004, 0.331879, 2.0e-06]
+  time_from_start: {sec: 7, nanosec: 810000000}
+- positions: [0.285694, 0.329301, 0.002351]
+  time_from_start: {sec: 7, nanosec: 820000000}
+- positions: [0.295043, 0.326528, 0.004877]
+  time_from_start: {sec: 7, nanosec: 830000000}
+- positions: [0.304984, 0.32358, 0.007564]
+  time_from_start: {sec: 7, nanosec: 841000000}
+- positions: [0.306386, 0.323048, 0.007989]
+  time_from_start: {sec: 7, nanosec: 850000000}
+- positions: [0.308909, 0.322091, 0.008752]
+  time_from_start: {sec: 7, nanosec: 860000000}
+- positions: [0.312581, 0.320698, 0.009864]
+  time_from_start: {sec: 7, nanosec: 870000000}
+- positions: [0.317288, 0.318913, 0.01129]
+  time_from_start: {sec: 7, nanosec: 880000000}
+- positions: [0.322925, 0.316775, 0.012997]
+  time_from_start: {sec: 7, nanosec: 890000000}
+- positions: [0.329401, 0.314319, 0.014957]
+  time_from_start: {sec: 7, nanosec: 901000000}
+- positions: [0.33663, 0.311577, 0.017147]
+  time_from_start: {sec: 7, nanosec: 910000000}
+- positions: [0.344538, 0.308577, 0.019541]
+  time_from_start: {sec: 7, nanosec: 920000000}
+- positions: [0.353057, 0.305346, 0.022121]
+  time_from_start: {sec: 7, nanosec: 930000000}
+- positions: [0.362126, 0.301906, 0.024867]
+  time_from_start: {sec: 7, nanosec: 940000000}
+- positions: [0.363384, 0.301299, 0.025304]
+  time_from_start: {sec: 7, nanosec: 950000000}
+- positions: [0.365775, 0.300145, 0.026134]
+  time_from_start: {sec: 7, nanosec: 960000000}
+- positions: [0.369184, 0.2985, 0.027317]
+  time_from_start: {sec: 7, nanosec: 970000000}
+- positions: [0.373512, 0.296412, 0.02882]
+  time_from_start: {sec: 7, nanosec: 980000000}
+- positions: [0.378664, 0.293925, 0.030609]
+  time_from_start: {sec: 7, nanosec: 990000000}
+- positions: [0.38456, 0.29108, 0.032655]
+  time_from_start: {sec: 8, nanosec: 0}
+- positions: [0.391124, 0.287912, 0.034934]
+  time_from_start: {sec: 8, nanosec: 10000000}
+- positions: [0.39829, 0.284454, 0.037422]
+  time_from_start: {sec: 8, nanosec: 20000000}
+- positions: [0.405998, 0.280734, 0.040098]
+  time_from_start: {sec: 8, nanosec: 30000000}
+- positions: [0.414193, 0.276779, 0.042943]
+  time_from_start: {sec: 8, nanosec: 40000000}
+- positions: [0.41528, 0.276079, 0.04339]
+  time_from_start: {sec: 8, nanosec: 50000000}
+- positions: [0.417344, 0.274801, 0.044237]
+  time_from_start: {sec: 8, nanosec: 60000000}
+- positions: [0.420288, 0.272976, 0.045446]
+  time_from_start: {sec: 8, nanosec: 70000000}
+- positions: [0.424024, 0.27066, 0.04698]
+  time_from_start: {sec: 8, nanosec: 80000000}
+- positions: [0.428473, 0.267901, 0.048807]
+  time_from_start: {sec: 8, nanosec: 90000000}
+- positions: [0.433563, 0.264743, 0.050897]
+  time_from_start: {sec: 8, nanosec: 100000000}
+- positions: [0.439231, 0.261227, 0.053224]
+  time_from_start: {sec: 8, nanosec: 110000000}
+- positions: [0.445419, 0.257389, 0.055765]
+  time_from_start: {sec: 8, nanosec: 120000000}
+- positions: [0.452074, 0.25326, 0.058498]
+  time_from_start: {sec: 8, nanosec: 130000000}
+- positions: [0.45915, 0.24887, 0.061403]
+  time_from_start: {sec: 8, nanosec: 141000000}
+- positions: [0.466604, 0.244245, 0.064464]
+  time_from_start: {sec: 8, nanosec: 150000000}
+- positions: [0.467451, 0.243452, 0.064898]
+  time_from_start: {sec: 8, nanosec: 160000000}
+- positions: [0.469059, 0.242125, 0.065721]
+  time_from_start: {sec: 8, nanosec: 171000000}
+- positions: [0.471353, 0.240228, 0.066897]
+  time_from_start: {sec: 8, nanosec: 180000000}
+- positions: [0.474264, 0.237817, 0.068388]
+  time_from_start: {sec: 8, nanosec: 190000000}
+- positions: [0.477731, 0.234944, 0.070164]
+  time_from_start: {sec: 8, nanosec: 200000000}
+- positions: [0.481697, 0.231656, 0.072195]
+  time_from_start: {sec: 8, nanosec: 210000000}
+- positions: [0.486113, 0.227993, 0.074458]
+  time_from_start: {sec: 8, nanosec: 220000000}
+- positions: [0.490934, 0.223993, 0.076927]
+  time_from_start: {sec: 8, nanosec: 231000000}
+- positions: [0.496119, 0.21969, 0.079583]
+  time_from_start: {sec: 8, nanosec: 240000000}
+- positions: [0.501633, 0.215115, 0.082408]
+  time_from_start: {sec: 8, nanosec: 250000000}
+- positions: [0.507441, 0.210294, 0.085383]
+  time_from_start: {sec: 8, nanosec: 261000000}
+- positions: [0.513515, 0.205251, 0.088495]
+  time_from_start: {sec: 8, nanosec: 271000000}
+- positions: [0.519829, 0.20001, 0.091729]
+  time_from_start: {sec: 8, nanosec: 280000000}
+- positions: [0.526357, 0.19459, 0.095073]
+  time_from_start: {sec: 8, nanosec: 290000000}
+- positions: [0.533079, 0.189009, 0.098516]
+  time_from_start: {sec: 8, nanosec: 300000000}
+- positions: [0.539129, 0.183986, 0.101615]
+  time_from_start: {sec: 8, nanosec: 310000000}
+- positions: [0.544574, 0.179465, 0.104405]
+  time_from_start: {sec: 8, nanosec: 320000000}
+- positions: [0.549474, 0.175397, 0.106915]
+  time_from_start: {sec: 8, nanosec: 330000000}
+- positions: [0.553884, 0.171735, 0.109174]
+  time_from_start: {sec: 8, nanosec: 340000000}
+- positions: [0.557854, 0.168439, 0.111207]
+  time_from_start: {sec: 8, nanosec: 350000000}
+- positions: [0.561426, 0.165473, 0.113037]
+  time_from_start: {sec: 8, nanosec: 360000000}
+- positions: [0.564641, 0.162804, 0.114684]
+  time_from_start: {sec: 8, nanosec: 371000000}
+- positions: [0.567535, 0.160401, 0.116167]
+  time_from_start: {sec: 8, nanosec: 380000000}
+- positions: [0.570139, 0.158239, 0.117501]
+  time_from_start: {sec: 8, nanosec: 390000000}
+- positions: [0.572483, 0.156293, 0.118701]
+  time_from_start: {sec: 8, nanosec: 400000000}
+- positions: [0.574592, 0.154542, 0.119782]
+  time_from_start: {sec: 8, nanosec: 411000000}
+- positions: [0.576491, 0.152965, 0.120754]
+  time_from_start: {sec: 8, nanosec: 421000000}
+- positions: [0.578199, 0.151547, 0.12163]
+  time_from_start: {sec: 8, nanosec: 430000000}
+- positions: [0.579737, 0.15027, 0.122417]
+  time_from_start: {sec: 8, nanosec: 441000000}
+- positions: [0.581121, 0.149121, 0.123126]
+  time_from_start: {sec: 8, nanosec: 450000000}
+- positions: [0.582367, 0.148087, 0.123765]
+  time_from_start: {sec: 8, nanosec: 460000000}
+- positions: [0.583488, 0.147156, 0.124339]
+  time_from_start: {sec: 8, nanosec: 470000000}
+- positions: [0.584497, 0.146318, 0.124856]
+  time_from_start: {sec: 8, nanosec: 480000000}
+- positions: [0.585405, 0.145564, 0.125321]
+  time_from_start: {sec: 8, nanosec: 490000000}
+- positions: [0.586222, 0.144886, 0.125739]
+  time_from_start: {sec: 8, nanosec: 500000000}
+- positions: [0.586958, 0.144275, 0.126116]
+  time_from_start: {sec: 8, nanosec: 510000000}
+- positions: [0.58762, 0.143725, 0.126455]
+  time_from_start: {sec: 8, nanosec: 520000000}
+- positions: [0.588215, 0.143231, 0.126761]
+  time_from_start: {sec: 8, nanosec: 530000000}
+- positions: [0.588752, 0.142786, 0.127035]
+  time_from_start: {sec: 8, nanosec: 540000000}
+- positions: [0.589234, 0.142385, 0.127282]
+  time_from_start: {sec: 8, nanosec: 550000000}
+- positions: [0.589668, 0.142024, 0.127505]
+  time_from_start: {sec: 8, nanosec: 560000000}
+- positions: [0.590059, 0.1417, 0.127705]
+  time_from_start: {sec: 8, nanosec: 570000000}
+- positions: [0.590411, 0.141408, 0.127885]
+  time_from_start: {sec: 8, nanosec: 580000000}
+- positions: [0.590728, 0.141145, 0.128047]
+  time_from_start: {sec: 8, nanosec: 590000000}
+- positions: [0.591013, 0.140908, 0.128193]
+  time_from_start: {sec: 8, nanosec: 600000000}
+- positions: [0.591269, 0.140695, 0.128325]
+  time_from_start: {sec: 8, nanosec: 610000000}
+- positions: [0.5915, 0.140504, 0.128443]
+  time_from_start: {sec: 8, nanosec: 621000000}
+- positions: [0.591708, 0.140331, 0.128549]
+  time_from_start: {sec: 8, nanosec: 630000000}
+- positions: [0.591895, 0.140176, 0.128645]
+  time_from_start: {sec: 8, nanosec: 640000000}
+- positions: [0.592063, 0.140036, 0.128731]
+  time_from_start: {sec: 8, nanosec: 650000000}
+- positions: [0.592214, 0.139911, 0.128809]
+  time_from_start: {sec: 8, nanosec: 660000000}
+- positions: [0.592351, 0.139797, 0.128879]
+  time_from_start: {sec: 8, nanosec: 670000000}
+- positions: [0.592473, 0.139696, 0.128942]
+  time_from_start: {sec: 8, nanosec: 680000000}
+- positions: [0.592584, 0.139604, 0.128998]
+  time_from_start: {sec: 8, nanosec: 691000000}
+- positions: [0.592683, 0.139521, 0.129049]
+  time_from_start: {sec: 8, nanosec: 700000000}
+- positions: [0.592772, 0.139447, 0.129095]
+  time_from_start: {sec: 8, nanosec: 710000000}
+- positions: [0.592853, 0.13938, 0.129136]
+  time_from_start: {sec: 8, nanosec: 720000000}
+- positions: [0.592925, 0.13932, 0.129173]
+  time_from_start: {sec: 8, nanosec: 730000000}
+- positions: [0.592991, 0.139266, 0.129207]
+  time_from_start: {sec: 8, nanosec: 740000000}
+- positions: [0.593049, 0.139217, 0.129237]
+  time_from_start: {sec: 8, nanosec: 750000000}
+- positions: [0.593102, 0.139174, 0.129264]
+  time_from_start: {sec: 8, nanosec: 760000000}
+- positions: [0.59315, 0.139134, 0.129288]
+  time_from_start: {sec: 8, nanosec: 770000000}
+- positions: [0.593192, 0.139099, 0.12931]
+  time_from_start: {sec: 8, nanosec: 780000000}
+- positions: [0.593231, 0.139067, 0.12933]
+  time_from_start: {sec: 8, nanosec: 790000000}
+- positions: [0.593265, 0.139038, 0.129347]
+  time_from_start: {sec: 8, nanosec: 800000000}
+- positions: [0.593297, 0.139012, 0.129363]
+  time_from_start: {sec: 8, nanosec: 810000000}
+- positions: [0.593325, 0.138989, 0.129378]
+  time_from_start: {sec: 8, nanosec: 820000000}
+- positions: [0.59335, 0.138968, 0.129391]
+  time_from_start: {sec: 8, nanosec: 830000000}
+- positions: [0.593373, 0.138949, 0.129402]
+  time_from_start: {sec: 8, nanosec: 840000000}
+- positions: [0.593393, 0.138932, 0.129413]
+  time_from_start: {sec: 8, nanosec: 850000000}
+- positions: [0.593412, 0.138917, 0.129422]
+  time_from_start: {sec: 8, nanosec: 860000000}
+- positions: [0.593428, 0.138903, 0.129431]
+  time_from_start: {sec: 8, nanosec: 870000000}
+- positions: [0.593443, 0.13889, 0.129438]
+  time_from_start: {sec: 8, nanosec: 880000000}
+- positions: [0.593456, 0.138879, 0.129445]
+  time_from_start: {sec: 8, nanosec: 891000000}
+- positions: [0.593469, 0.138869, 0.129452]
+  time_from_start: {sec: 8, nanosec: 900000000}
+- positions: [0.593479, 0.13886, 0.129457]
+  time_from_start: {sec: 8, nanosec: 910000000}
+- positions: [0.593489, 0.138852, 0.129462]
+  time_from_start: {sec: 8, nanosec: 920000000}
+- positions: [0.593498, 0.138845, 0.129467]
+  time_from_start: {sec: 8, nanosec: 930000000}
+- positions: [0.593506, 0.138838, 0.129471]
+  time_from_start: {sec: 8, nanosec: 940000000}
+- positions: [0.593513, 0.138832, 0.129474]
+  time_from_start: {sec: 8, nanosec: 950000000}
+- positions: [0.593519, 0.138827, 0.129478]
+  time_from_start: {sec: 8, nanosec: 960000000}
+- positions: [0.593525, 0.138822, 0.129481]
+  time_from_start: {sec: 8, nanosec: 970000000}
+- positions: [0.59353, 0.138818, 0.129483]
+  time_from_start: {sec: 8, nanosec: 980000000}
+- positions: [0.593535, 0.138814, 0.129486]
+  time_from_start: {sec: 8, nanosec: 990000000}
+- positions: [0.593539, 0.13881, 0.129488]
+  time_from_start: {sec: 9, nanosec: 0}
+- positions: [0.593543, 0.138807, 0.12949]
+  time_from_start: {sec: 9, nanosec: 10000000}
+- positions: [0.593547, 0.138804, 0.129491]
+  time_from_start: {sec: 9, nanosec: 20000000}
+- positions: [0.59355, 0.138802, 0.129493]
+  time_from_start: {sec: 9, nanosec: 30000000}
+- positions: [0.593552, 0.1388, 0.129494]
+  time_from_start: {sec: 9, nanosec: 40000000}
+- positions: [0.593555, 0.138798, 0.129496]
+  time_from_start: {sec: 9, nanosec: 50000000}
+- positions: [0.593557, 0.138796, 0.129497]
+  time_from_start: {sec: 9, nanosec: 60000000}
+- positions: [0.593559, 0.138794, 0.129498]
+  time_from_start: {sec: 9, nanosec: 70000000}
+- positions: [0.593561, 0.138793, 0.129499]
+  time_from_start: {sec: 9, nanosec: 80000000}
+- positions: [0.593563, 0.138791, 0.1295]
+  time_from_start: {sec: 9, nanosec: 91000000}
+- positions: [0.593564, 0.13879, 0.1295]
+  time_from_start: {sec: 9, nanosec: 100000000}
+- positions: [0.593565, 0.138789, 0.129501]
+  time_from_start: {sec: 9, nanosec: 110000000}
+- positions: [0.593567, 0.138788, 0.129502]
+  time_from_start: {sec: 9, nanosec: 120000000}
+- positions: [0.593568, 0.138787, 0.129502]
+  time_from_start: {sec: 9, nanosec: 130000000}
+- positions: [0.593569, 0.138786, 0.129503]
+  time_from_start: {sec: 9, nanosec: 140000000}
+- positions: [0.593569, 0.138785, 0.129503]
+  time_from_start: {sec: 9, nanosec: 150000000}
+- positions: [0.59357, 0.138785, 0.129504]
+  time_from_start: {sec: 9, nanosec: 160000000}
+- positions: [0.593571, 0.138784, 0.129504]
+  time_from_start: {sec: 9, nanosec: 170000000}
+- positions: [0.593572, 0.138784, 0.129504]
+  time_from_start: {sec: 9, nanosec: 180000000}
+- positions: [0.593572, 0.138783, 0.129505]
+  time_from_start: {sec: 9, nanosec: 190000000}
+- positions: [0.593573, 0.138783, 0.129505]
+  time_from_start: {sec: 9, nanosec: 200000000}
+- positions: [0.593573, 0.138782, 0.129505]
+  time_from_start: {sec: 9, nanosec: 210000000}
+- positions: [0.593574, 0.138782, 0.129505]
+  time_from_start: {sec: 9, nanosec: 220000000}
+- positions: [0.593574, 0.138782, 0.129505]
+  time_from_start: {sec: 9, nanosec: 230000000}
+- positions: [0.593574, 0.138781, 0.129506]
+  time_from_start: {sec: 9, nanosec: 240000000}
+- positions: [0.593575, 0.138781, 0.129506]
+  time_from_start: {sec: 9, nanosec: 250000000}
+- positions: [0.593575, 0.138781, 0.129506]
+  time_from_start: {sec: 9, nanosec: 260000000}
+- positions: [0.593575, 0.138781, 0.129506]
+  time_from_start: {sec: 9, nanosec: 270000000}
+- positions: [0.593575, 0.138781, 0.129506]
+  time_from_start: {sec: 9, nanosec: 280000000}
+- positions: [0.593575, 0.13878, 0.129506]
+  time_from_start: {sec: 9, nanosec: 290000000}
+- positions: [0.593576, 0.13878, 0.129506]
+  time_from_start: {sec: 9, nanosec: 300000000}
+- positions: [0.593576, 0.13878, 0.129506]
+  time_from_start: {sec: 9, nanosec: 310000000}
+- positions: [0.593576, 0.13878, 0.129507]
+  time_from_start: {sec: 9, nanosec: 320000000}
+- positions: [0.593576, 0.13878, 0.129507]
+  time_from_start: {sec: 9, nanosec: 330000000}
+- positions: [0.593576, 0.13878, 0.129507]
+  time_from_start: {sec: 9, nanosec: 340000000}
+- positions: [0.593576, 0.13878, 0.129507]
+  time_from_start: {sec: 9, nanosec: 350000000}
+- positions: [0.593576, 0.13878, 0.129507]
+  time_from_start: {sec: 9, nanosec: 360000000}
+- positions: [0.593576, 0.13878, 0.129507]
+  time_from_start: {sec: 9, nanosec: 370000000}
+- positions: [0.593577, 0.13878, 0.129507]
+  time_from_start: {sec: 9, nanosec: 380000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 390000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 400000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 410000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 420000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 430000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 440000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 450000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 460000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 470000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 480000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 490000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 500000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 510000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 520000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 530000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 540000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 550000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 560000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 570000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 580000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 590000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 601000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 610000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 620000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 630000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 640000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 651000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 660000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 670000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 680000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 690000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 700000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 710000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 721000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 730000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 740000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 750000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 760000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 770000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 780000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 790000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 800000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 810000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 820000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 830000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 840000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 850000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 860000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 870000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 880000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 890000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 900000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 910000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 921000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 930000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 940000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 950000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 960000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 970000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 980000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 9, nanosec: 990000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 0}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 10000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 21000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 30000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 40000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 50000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 60000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 70000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 80000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 90000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 100000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 110000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 120000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 130000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 140000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 150000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 160000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 171000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 180000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 190000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 200000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 210000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 220000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 230000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 240000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 250000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 260000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 270000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 280000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 290000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 300000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 310000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 320000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 330000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 340000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 350000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 360000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 370000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 380000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 390000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 401000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 410000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 420000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 430000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 440000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 450000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 460000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 471000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 480000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 490000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 500000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 510000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 520000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 528000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 541000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 550000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 560000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 570000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 580000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 590000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 600000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 610000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 620000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 631000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 640000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 650000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 660000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 670000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 681000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 690000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 700000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 710000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 720000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 730000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 740000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 750000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 760000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 770000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 780000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 790000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 800000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 810000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 820000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 830000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 840000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 850000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 860000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 871000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 880000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 890000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 900000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 910000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 920000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 930000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 940000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 951000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 960000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 970000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 980000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 10, nanosec: 991000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 0}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 10000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 20000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 30000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 40000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 50000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 60000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 70000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 80000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 91000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 100000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 110000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 120000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 131000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 140000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 151000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 160000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 171000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 180000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 190000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 201000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 210000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 220000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 230000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 240000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 250000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 260000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 270000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 280000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 290000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 300000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 310000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 320000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 330000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 340000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 350000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 360000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 370000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 380000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 390000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 400000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 410000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 420000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 430000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 440000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 450000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 460000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 470000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 480000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 490000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 500000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 510000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 521000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 530000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 540000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 550000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 560000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 570000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 580000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 590000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 600000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 610000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 620000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 630000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 640000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 650000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 660000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 670000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 680000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 690000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 700000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 711000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 720000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 730000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 741000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 751000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 760000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 770000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 781000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 790000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 800000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 810000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 821000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 830000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 840000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 850000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 860000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 870000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 880000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 890000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 900000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 910000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 920000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 930000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 940000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 950000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 960000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 970000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 980000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 11, nanosec: 990000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 0}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 10000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 20000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 30000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 40000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 51000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 60000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 70000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 80000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 90000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 100000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 110000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 120000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 130000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 140000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 150000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 160000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 170000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 180000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 190000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 200000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 210000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 220000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 230000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 240000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 250000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 260000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 270000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 280000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 290000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 300000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 310000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 320000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 330000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 340000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 350000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 360000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 370000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 380000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 390000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 400000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 410000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 420000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 430000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 440000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 450000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 460000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 470000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 480000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 491000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 500000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 510000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 520000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 530000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 540000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 550000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 560000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 571000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 580000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 591000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 600000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 611000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 620000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 630000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 640000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 650000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 660000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 670000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 680000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 691000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 700000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 710000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 720000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 730000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 740000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 750000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 760000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 770000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 780000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 790000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 800000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 810000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 820000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 830000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 840000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 851000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 860000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 871000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 881000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 890000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 900000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 910000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 920000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 930000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 941000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 950000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 960000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 970000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 981000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 12, nanosec: 990000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 0}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 10000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 20000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 30000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 40000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 50000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 60000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 70000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 80000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 90000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 100000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 110000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 120000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 130000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 140000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 150000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 160000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 170000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 180000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 190000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 200000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 210000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 221000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 230000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 240000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 250000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 260000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 270000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 280000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 290000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 300000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 310000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 320000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 330000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 340000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 351000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 360000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 370000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 380000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 390000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 400000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 411000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 421000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 431000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 440000000}
+- positions: [0.593577, 0.138779, 0.129507]
+  time_from_start: {sec: 13, nanosec: 450000000}

@@ -1,0 +1,165 @@
+#!/usr/bin/env python3
+"""Regenerate urdf/neck_body.urdf.xacro from config/fusion_export.json.
+
+fusion_export.json is written by the Fusion 360 export script (tools/fusion_export.py,
+run inside Fusion). It holds joint origins/axes/limits measured at the Fusion zero
+pose and per-link mass properties computed by Fusion.
+
+Usage:  python3 tools/generate_urdf.py [--density 1.24]
+  --density  g/cm^3 of the printed parts. Fusion assigned "Steel" (7.85) to every
+             body, which makes the head ~1.9 kg. Default rescales to PLA (1.24).
+             Pass 7.85 to keep Fusion's values unchanged.
+"""
+import argparse
+import json
+import os
+
+import numpy as np
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+PKG = os.path.dirname(HERE)
+
+# Fusion as-built joint -> (URDF joint name, parent link, child link)
+JOINT_MAP = {
+    'Revolute 1': 'lower_pitch_joint',
+    'Revolute 2': 'upper_pitch_joint',
+    'Revolute 3': 'head_yaw_joint',
+}
+LINK_COLORS = {
+    'base_link': '0.25 0.25 0.27 1',
+    'pan_link': '0.55 0.55 0.58 1',
+    'mid_link': '0.40 0.40 0.43 1',
+    'head_link': '0.80 0.80 0.82 1',
+}
+# Feetech STS3215 (12 V): ~2.9 N·m stall, ~0.222 s/60 deg no-load
+EFFORT = 2.9
+VELOCITY = 4.7
+
+
+def f2r_vec(v):
+    """Fusion -> ROS axes. The NECK BODY design is Z-up, same as ROS."""
+    return np.array(v, dtype=float)
+
+
+def f2r_mat(m):
+    return np.array(m, dtype=float)
+
+
+def clean(x, eps=1e-9):
+    return 0.0 if abs(x) < eps else float(x)
+
+
+def fmt(v, nd=6):
+    return ' '.join(f'{clean(x):.{nd}g}' for x in v)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--density', type=float, default=1.24)
+    args = ap.parse_args()
+
+    data = json.load(open(os.path.join(PKG, 'config', 'fusion_export.json')))
+    frames = {k: np.array(v) for k, v in data['link_frame_world_ros_m'].items()}
+
+    links_xml = []
+    for ln, info in data['links'].items():
+        fusion_density = info['mass_kg'] * 1000.0 / info['volume_cm3']  # g/cm^3
+        scale = args.density / fusion_density
+        m = info['mass_kg'] * scale
+        c_f = np.array(info['com_fusion_cm'])
+        xx, yy, zz, xy, yz, xz = info['I_world_origin_kgcm2']
+        I0 = np.array([[xx, xy, xz], [xy, yy, yz], [xz, yz, zz]])  # Fusion stores tensor entries
+        Ic = I0 - info['mass_kg'] * (c_f @ c_f * np.eye(3) - np.outer(c_f, c_f))
+        Ic = f2r_mat(Ic) * scale * 1e-4  # kg*cm^2 -> kg*m^2, steel -> chosen density
+        com = f2r_vec(c_f) / 100.0 - frames[ln]
+        links_xml.append(f'''
+  <!-- {ln}: Fusion occurrence "{info['occ']}", volume {info['volume_cm3']:.1f} cm^3 -->
+  <link name="{ln}">
+    <visual>
+      <geometry><mesh filename="package://neck_body_description/meshes/visual/{ln}.stl"/></geometry>
+      <material name="{ln}_mat"><color rgba="{LINK_COLORS[ln]}"/></material>
+    </visual>
+    <collision>
+      <geometry><mesh filename="package://neck_body_description/meshes/collision/{ln}.stl"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="{fmt(com)}" rpy="0 0 0"/>
+      <mass value="{m:.6g}"/>
+      <inertia ixx="{Ic[0,0]:.6g}" ixy="{Ic[0,1]:.6g}" ixz="{Ic[0,2]:.6g}" iyy="{Ic[1,1]:.6g}" iyz="{Ic[1,2]:.6g}" izz="{Ic[2,2]:.6g}"/>
+    </inertial>
+  </link>''')
+
+    joints_xml = []
+    for fj, j in data['joints'].items():
+        name = JOINT_MAP[fj]
+        xyz = frames[j['child']] - frames[j['parent']]
+        ax = np.array(j['axis_ros'])
+        ax = ax / np.linalg.norm(ax)
+        joints_xml.append(f'''
+  <!-- Fusion "{fj}" ({j['child']} relative to {j['parent']}) -->
+  <joint name="{name}" type="revolute">
+    <parent link="{j['parent']}"/>
+    <child link="{j['child']}"/>
+    <origin xyz="{fmt(xyz)}" rpy="0 0 0"/>
+    <axis xyz="{fmt(ax)}"/>
+    <limit lower="{j['lower']:.6f}" upper="{j['upper']:.6f}" effort="{EFFORT}" velocity="{VELOCITY}"/>
+    <dynamics damping="0.1" friction="0.05"/>
+  </joint>''')
+
+    joint_names = [JOINT_MAP[k] for k in data['joints']]
+    # "home" = the pose the Fusion design was saved in (upright head)
+    home = {JOINT_MAP[k]: v for k, v in data['fusion_joint_values_at_export_time'].items()}
+    ros2_control = '\n'.join(f'''      <joint name="{n}">
+        <command_interface name="position"/>
+        <state_interface name="position"><param name="initial_value">{home[n]:.6f}</param></state_interface>
+        <state_interface name="velocity"/>
+      </joint>''' for n in joint_names)
+    with open(os.path.join(PKG, 'config', 'home_pose.yaml'), 'w', newline='\n') as fh:
+        fh.write('# Pose the Fusion design was saved in (upright head): start pose of the\n'
+                 '# joint_state_publisher_gui sliders (Gazebo uses the same values from the URDF).\n')
+        fh.write('/**:\n  ros__parameters:\n    zeros:\n')
+        for n in joint_names:
+            fh.write(f'      {n}: {home[n]:.6f}\n')
+
+    xacro = f'''<?xml version="1.0"?>
+<!-- GENERATED by tools/generate_urdf.py from config/fusion_export.json (Fusion 360 "NECK BODY").
+     Density used for inertials: {args.density} g/cm^3. Edit the generator, not this file. -->
+<robot name="neck_body" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:arg name="use_gazebo" default="false"/>
+  <xacro:arg name="fix_to_world" default="true"/>
+
+  <xacro:if value="$(arg fix_to_world)">
+    <link name="world"/>
+    <joint name="world_to_base" type="fixed">
+      <parent link="world"/>
+      <child link="base_link"/>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+    </joint>
+  </xacro:if>
+{''.join(links_xml)}
+{''.join(joints_xml)}
+
+  <xacro:if value="$(arg use_gazebo)">
+    <ros2_control name="NeckBodyGz" type="system">
+      <hardware>
+        <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+      </hardware>
+{ros2_control}
+    </ros2_control>
+
+    <gazebo>
+      <plugin filename="gz_ros2_control-system" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+        <parameters>$(find neck_body_description)/config/controllers.yaml</parameters>
+      </plugin>
+    </gazebo>
+  </xacro:if>
+</robot>
+'''
+    out = os.path.join(PKG, 'urdf', 'neck_body.urdf.xacro')
+    open(out, 'w', newline='\n').write(xacro)
+    print('wrote', out)
+
+
+if __name__ == '__main__':
+    main()
