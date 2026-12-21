@@ -1,0 +1,8 @@
+# Pose the Fusion design was saved in: start pose of the joint_state_publisher_gui
+# sliders (Gazebo uses the same values from the URDF).
+/**:
+  ros__parameters:
+    zeros:
+      lower_pitch_joint: 0.000000
+      upper_pitch_joint: 0.000000
+      head_yaw_joint: 0.000000
